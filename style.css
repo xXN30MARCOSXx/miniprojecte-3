@@ -1,0 +1,111 @@
+
+body {
+    background-color: #2505b3;
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #17243a;
+    color: white;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #17243a;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin: 10px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+#home {
+    background-color: #b5bec8;
+    padding: 100px 50px;
+}
+
+#home h1 {
+    font-size: 40px;
+    color: #17243a;
+}
+
+#home a {
+    background-color: white;
+    color: black;
+    padding: 15px;
+    text-decoration: none;
+}
+
+#mission {
+    background-color: #17243a;
+    color: white;
+    padding: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#mission h2 {
+    width: 30%;
+}
+
+#mission p {
+    width: 45%;
+}
+
+#mission a {
+    color: white;
+    border: 1px solid white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+#solutions {
+    background-color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+#solutions h2 {
+    color: #17243a;
+}
+
+footer {
+    background-color: #17243a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
