@@ -52,8 +52,10 @@ nav a:hover {
 }
 
 #home {
-    background-color: #b5bec8;
     padding: 100px 50px;
+    background-image: url('img/krakenimages-376KN_ISplE-unsplash.webp');
+    background-size: cover;
+
 }
 
 #home h1 {
